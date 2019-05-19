@@ -54,7 +54,7 @@ With react, we just need to config at the beginning. And make sure page will be 
 With Vue, we can add in prototype of Vue as directive.
 
      function languagePlugin (Vue) {
-         Vue.prototype.$btbLan= Vue.$btbLan= new Language();
+         Vue.prototype.$btbLang = Vue.$btbLang = new Language();
      }
 
 Init the language with initiator before we execute Vue.use(languagePlugin). Same as React, make sure page will be re-rendered while changing the language.
