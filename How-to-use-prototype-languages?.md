@@ -24,7 +24,7 @@ There are two part we need to import firstly, Language and initiator.
 Before to use, we have to initiator. The input is an Array and the structure of each entry is { index: '', label: '', vocabulary: {...} } as each language.
 
      initiator([
-         { index: 'en_US', label: 'US', vocabulary: {'text': 'text %1, test%2, test %1'} },
+         { index: 'en_US', label: 'US', vocabulary: {'text': 'test %1, test%2, test %1'} },
          { index: 'zh_TW', label: 'Taiwan', vocabulary: {'text': '測試 %1, 測試%2, 測試 %1'} }
      ])
 
@@ -49,6 +49,16 @@ Then, we have some hooks inside the Language:
 - languages.translate(stringIndex, repacement);
 
   // To translate string by the current language. 
+
+>
+>   For example: text is the index of 'test %1, test%2, test %1'; 
+>
+>   Then %1, %2 are the target we want to replace by 'abc' and 'xyz'; 
+>
+>   The repacement will be defined as {'%1': 'abc', '%2': 'xyz'}; 
+>
+>   After translate, we will get 'test abc, testxyz, test abc'.
+>
 
 ## with Framework
 
