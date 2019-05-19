@@ -20,7 +20,7 @@ There are two part we need to import firstly, Language and initiator.
      // import
      import Language, { initiator } from '@blacktoolbox/prototype-languages';
 
-### initiator
+### Initiator
 Before to use, we have to initiator. The input is an Array and the structure of each entry is { index: '', label: '', vocabulary: {...} } as each language.
 
      initiator([
@@ -28,21 +28,26 @@ Before to use, we have to initiator. The input is an Array and the structure of 
          { index: 'zh_TW', label: 'Taiwan', vocabulary: {'text': '測試 %1, 測試%2, 測試 %1'} }
      ])
 
-### translate
+### Translate
 And then we can begin to use after to new a instance from Language. The default language is the first in the initiator config
      const languages = new Language();
 
 Then, we have some hooks inside the Language:
+
 - languages.menu();
+
   // To list out the menu of languages, for you can render a language list as a selector likely.
 
 - languages.get(); 
+
   // To get the current language.
 
-- languages.set(languageIndex) 
+- languages.set(languageIndex);
+
   // To set new language Index as current language. Do not forget to update rendering, and then all translate() will be with the new setting.
 
-- languages.translate(stringIndex, repacement) 
+- languages.translate(stringIndex, repacement);
+
   // To translate string by the current language. 
 
 ## with Framework
