@@ -1,4 +1,4 @@
-Because the demonstration web are refactoring, I have no page to show you how to use this prototype, so I write the Wiki for temporary.
+Because the demonstration web are refactoring, I have no page to show you how to use this prototype, so I write the Wiki for **temporary**.
 
 # Installation
 
