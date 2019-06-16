@@ -11,6 +11,7 @@ Using with [NPM](https://www.npmjs.com/):
 
      // using CommonJS modules
      var Language= require('@blacktoolbox/prototype-languages');
+     var initializer = require('@blacktoolbox/prototype-languages').initializer ;
 
 # Application
 
