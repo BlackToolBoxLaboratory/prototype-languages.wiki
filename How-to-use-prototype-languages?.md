@@ -15,21 +15,21 @@ Using with [NPM](https://www.npmjs.com/):
 # Application
 
 ## General
-There are two part we need to import firstly, Language and initiator.
+There are two part we need to import firstly, Language and initializer.
 
      // import
-     import Language, { initiator } from '@blacktoolbox/prototype-languages';
+     import Language, { initializer} from '@blacktoolbox/prototype-languages';
 
-### Initiator
-Before to use, we have to initiator. The input is an Array and the structure of each entry is { index: '', label: '', vocabulary: {...} } as each language.
+### Initializer
+Before to use, we have to initializer. The input is an Array and the structure of each entry is { index: '', label: '', dictionary: {...} } as each language.
 
-     initiator([
-         { index: 'en_US', label: 'US', vocabulary: {'text': 'test %1, test%2, test %1'} },
-         { index: 'zh_TW', label: 'Taiwan', vocabulary: {'text': '測試 %1, 測試%2, 測試 %1'} }
+     initializer([
+         { index: 'en_US', label: 'US', dictionary: {'text': 'test %1, test%2, test %1'} },
+         { index: 'zh_TW', label: 'Taiwan', dictionary: {'text': '測試 %1, 測試%2, 測試 %1'} }
      ])
 
 ### Translate
-And then we can begin to use after to new a instance from Language. The default language is the first in the initiator config
+And then we can begin to use after to new a instance from Language. The default language is the first in the initializerconfig
      const languages = new Language();
 
 Then, we have some hooks inside the Language:
@@ -72,4 +72,4 @@ With Vue, we can add in prototype of Vue as directive.
          Vue.prototype.$btbLang = Vue.$btbLang = new Language();
      }
 
-Init the language with initiator before we execute Vue.use(languagePlugin). Same as React, make sure page will be re-rendered while changing the language.
+Init the language with initializer before we execute Vue.use(languagePlugin). Same as React, make sure page will be re-rendered while changing the language.
