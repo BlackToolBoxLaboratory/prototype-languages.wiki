@@ -18,7 +18,7 @@ Using with [NPM](https://www.npmjs.com/):
 There are two part we need to import firstly, Language and initializer.
 
      // import
-     import Language, { initializer} from '@blacktoolbox/prototype-languages';
+     import Language, { initializer } from '@blacktoolbox/prototype-languages';
 
 ### Initializer
 Before to use, we have to initializer. The input is an Array and the structure of each entry is { index: '', label: '', dictionary: {...} } as each language.
