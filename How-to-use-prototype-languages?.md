@@ -42,7 +42,7 @@ dictionary: {
   }
 }
 ```
-> Then, languages.translate('a.aa.aaa') will be 'AAA' and languages.translate('b.ba') will be 'BA'.
+> Then, languages.translate('a.aa.aaa') will be 'AAA' and languages.translate('b.ba') will be 'BA'. And while can not finding its string, it will response the key path as our input.
 
 ### Translate
 And then we can begin to use after to new a instance from Language. The default language is the first in the initializerconfig
