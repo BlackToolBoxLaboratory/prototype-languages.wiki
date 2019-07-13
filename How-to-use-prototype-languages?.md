@@ -28,6 +28,17 @@ Before to use, we have to initializer. The input is an Array and the structure o
          { index: 'en_US', label: 'US', dictionary: {'text': 'test %1, test%2, test %1'} },
          { index: 'zh_TW', label: 'Taiwan', dictionary: {'text': '測試 %1, 測試%2, 測試 %1'} }
      ])
+> After v1.1.0, it is supported to use nest-structure dictionary which means we can defined like:
+```
+dictionary: {
+  'a':{
+    'aa': {
+      'aaa': 'AAA',
+      'aab': 'AAB'
+    }
+  }
+}
+```
 
 ### Translate
 And then we can begin to use after to new a instance from Language. The default language is the first in the initializerconfig
