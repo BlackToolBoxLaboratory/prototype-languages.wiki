@@ -4,31 +4,39 @@ Because the demonstration web are refactoring, I have no page to show you how to
 
 Using with [NPM](https://www.npmjs.com/):
 
-     $ npm install --save @blacktoolbox/prototype-languages
+```
+$ npm install --save @blacktoolbox/prototype-languages
 
-     // using ES6 modules
-     import Language, { initializer } from '@blacktoolbox/prototype-languages';
+// using ES6 modules
+import Language, { initializer } from '@blacktoolbox/prototype-languages';
 
-     // using CommonJS modules
-     var Language= require('@blacktoolbox/prototype-languages');
-     var initializer = require('@blacktoolbox/prototype-languages').initializer ;
+// using CommonJS modules
+var Language= require('@blacktoolbox/prototype-languages');
+var initializer = require('@blacktoolbox/prototype-languages').initializer ;
+```
 
 # Application
 
 ## General
 There are two part we need to import firstly, Language and initializer.
 
-     // import
-     import Language, { initializer } from '@blacktoolbox/prototype-languages';
+```
+// import
+import Language, { initializer } from '@blacktoolbox/prototype-languages';
+```
 
 ### Initializer
 Before to use, we have to initializer. The input is an Array and the structure of each entry is { index: '', label: '', dictionary: {...} } as each language.
 
-     initializer([
-         { index: 'en_US', label: 'US', dictionary: {'text': 'test %1, test%2, test %1'} },
-         { index: 'zh_TW', label: 'Taiwan', dictionary: {'text': '測試 %1, 測試%2, 測試 %1'} }
-     ])
+```
+initializer([
+  { index: 'en_US', label: 'US', dictionary: {'text': 'test %1, test%2, test %1'} },
+  { index: 'zh_TW', label: 'Taiwan', dictionary: {'text': '測試 %1, 測試%2, 測試 %1'} }
+])
+```
+
 > After v1.1.0, it is supported to use nest-structure dictionary which means we can defined like:
+
 ```
 dictionary: {
   'a':{
